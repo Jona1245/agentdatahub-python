@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentdatahub"
+dynamic = ["version"]
+description = "Free, no-key public data for AI agents: official statistics, central bank rates, FX, energy and weather, with LangChain, LlamaIndex and CrewAI tools."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Agent Data Hub" }]
+keywords = ["ai agents", "llm tools", "langchain", "llamaindex", "crewai", "mcp", "open data", "statistics", "economic data", "time series"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=0.3"]
+llamaindex = ["llama-index-core>=0.12"]
+crewai = ["crewai>=0.100"]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://api.agentdatahub.de"
+Documentation = "https://api.agentdatahub.de/docs"
+Repository = "https://github.com/Jona1245/agentdatahub-python"
+Issues = "https://github.com/Jona1245/agentdatahub-python/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "agentdatahub._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+agentdatahub = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
