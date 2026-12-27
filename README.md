@@ -1,3 +1,5 @@
+<img src="https://api.agentdatahub.de/icon.png" alt="Agent Data Hub" width="72">
+
 # agentdatahub
 
 Free, no-key public data for AI agents. One tool set gives your LangChain, LlamaIndex or CrewAI agent
@@ -8,7 +10,7 @@ official statistics, central bank rates, exchange rates, energy prices, weather 
   Eurostat, ECB rates and bond yields, Statistics Canada, Destatis, German power prices
 - **Every answer names its source, licence and data freshness**, so the agent can cite it
 - **Short answers** (median ~500 tokens) instead of whole web pages
-- No API key, no signup. Free quota: 1,000 calls per day per IP.
+- Works without key or signup; the current free limits are on [api.agentdatahub.de/plans](https://api.agentdatahub.de/plans)
 
 Service: [api.agentdatahub.de](https://api.agentdatahub.de) · Docs: [api.agentdatahub.de/docs](https://api.agentdatahub.de/docs)
 

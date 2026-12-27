@@ -1,6 +1,6 @@
 """Small, dependency-free client for the Agent Data Hub API (https://api.agentdatahub.de).
 
-No API key or signup: free quota of 1,000 calls per day per IP. Every answer names its source,
+No API key or signup: current free limits: https://api.agentdatahub.de/plans. Every answer names its source,
 licence and data freshness. Uses only the Python standard library.
 """
 
